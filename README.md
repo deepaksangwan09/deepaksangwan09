@@ -2,7 +2,20 @@
 
 ### 🚀 A passionate full-stack developer from India. Currently a final year student at MIET< Meerut.
 
-<!-- Social & Coding Profile Badges -->
+---
+
+### 📌 About Me
+
+- 🌱 I’m currently learning React, System Design.
+- 👯 I’m looking to collaborate on **[Open Source Projects / Web Apps]**
+- 💬 Ask me about **Data Structures, Algorithms, React, and Node.js**
+- ⚡ Fun fact: I run on coffee, semicolons, and the satisfaction of seeing Build Succeeded on the first try
+
+---
+
+### 🌐 Connect with Me
+
+**Socials & Coding Profiles:**
 <p align="left">
   <a href="https://www.linkedin.com/in/deepak--sangwan/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="deepaksangwan930@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
@@ -29,9 +42,15 @@
 
 ---
 
-### 📊 GitHub Stats
+### 📈 GitHub Stats & Contribution Graph
 
-<p align="left">
+<!-- Daily Activity Contribution Graph -->
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=deepaksangwan09&theme=react-dark" alt="GitHub Contribution Graph" width="100%" />
+</p>
+
+<!-- GitHub Stats Overview -->
+<p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=deepaksangwan09&show_icons=true&theme=radial" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=deepaksangawan09&layout=compact&theme=radial" alt="Top Languages" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=deepaksangwan09&layout=compact&theme=radial" alt="Top Languages" width="48%" />
 </p>
