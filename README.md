@@ -1,6 +1,6 @@
 # Hi 👋, I'm DEEPAK SANGWAN
 
-### 🚀 A passionate full-stack developer from India. Currently a final year student at MIET< Meerut.
+### 🚀 A passionate full-stack developer from India. Currently a final year student at MIET,Meerut.
 
 ---
 
