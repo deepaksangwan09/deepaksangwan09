@@ -6,7 +6,7 @@
 
 ### 📌 About Me
 
-- 🌱 I’m currently learning React, System Design.
+- 🌱 I’m currently learning Backend & DSA
 - 👯 I’m looking to collaborate on **Open Source Projects / Web Apps**
 - 💬 Ask me about **Data Structures, Algorithms, React, and Node.js**
 - ⚡ Fun fact: I run on coffee, semicolons, and the satisfaction of seeing Build Succeeded on the first try
